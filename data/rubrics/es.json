@@ -1,0 +1,38 @@
+{
+  "language": "es",
+  "name": "Spanish",
+  "skills": {
+    "vocabulary": {
+      "weight": 1.0,
+      "notes": "Spanish vocabulary descriptor"
+    },
+    "grammar": {
+      "weight": 1.0,
+      "notes": "Spanish grammar descriptor"
+    },
+    "reading": {
+      "weight": 1.0,
+      "notes": "Spanish reading descriptor"
+    },
+    "writing": {
+      "weight": 1.2,
+      "notes": "Spanish writing descriptor"
+    },
+    "listening": {
+      "weight": 1.0,
+      "notes": "Spanish listening descriptor"
+    },
+    "speaking": {
+      "weight": 1.0,
+      "notes": "Spanish speaking descriptor"
+    }
+  },
+  "bands": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+  ]
+}
